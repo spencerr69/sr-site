@@ -298,4 +298,12 @@ export const FESTS: Fest[] = [
     href: "https://soundcloud.com/gay-jazz",
   },
 ];
-export const PHOTOS: Photo[] = [];
+export const PHOTOS: Photo[] = [
+  {
+    file: "orange-sweater-dad-slay.jpg",
+    alt: "Spencer Raymond in glasses and a bright orange sweater, looking deadpan into the camera from below, with blue sky and power lines behind",
+    credit: "Spencer Raymond",
+    width: 2250,
+    height: 3000,
+  },
+];
